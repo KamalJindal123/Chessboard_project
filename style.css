@@ -1,0 +1,66 @@
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.chessboard{
+    border: 2px solid black;
+    height: 640px;
+    width: 80%;
+    display: flex;
+    flex-wrap: wrap;
+}
+.chessboard div{
+    width:10%;
+    height: 80px;
+    width: calc(100% / 8); 
+
+
+}
+.a{
+    background-color: white;
+
+}
+
+.b{
+    background-color: black;
+}
+h1{
+    text-align: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    padding: 10px 40px;
+    background-color: #9d9b99;
+}
+.nav-left, .nav-right{
+    display: flex;
+    gap: 15px;
+}
+u
+a{
+    text-decoration: none;
+    color: #4b2d16; 
+    font-size: 16px;
+    font-family: Georgia, serif;
+}
+
+.logo{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%); 
+    color: black;
+    font-weight: 700;
+    font-size: 20px;
+    border-radius: 50%;
+    width:70px;
+    height: 70px;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+}
